@@ -13,3 +13,5 @@ Object.assign(translations,{"Ver Grande Prémio":["Ver Grande Prémio","View Gra
 Object.assign(translations,{"Corrida anterior":["Corrida anterior","Previous race","Corrida anterior"],"Próxima corrida":["Próxima corrida","Next race","Próxima corrida"],"Navegação entre Grandes Prémios":["Navegação entre Grandes Prémios","Grand Prix navigation","Navegação entre Grandes Prêmios"]});
 
 Object.assign(translations,{"A corrida pelo título começa aqui.":["A corrida pelo título começa aqui.","The race for the title starts here.","A briga pelo título começa aqui!"],"Ver classificação completa":["Ver classificação completa","View full standings","Ver classificação completa"],"Líder do campeonato":["Líder do campeonato","Championship leader","Líder do campeonato"]});
+
+Object.assign(translations,{"Conhecer os pilotos":["Conhecer os pilotos","Meet the drivers","Conhecer a galera"],"Os resultados de cada Grande Prémio.":["Os resultados de cada Grande Prémio.","Results from every Grand Prix.","Os resultados de cada Grande Prêmio."],"Ver todos os resultados":["Ver todos os resultados","View all results","Ver todos os resultados"]});
