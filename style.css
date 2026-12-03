@@ -257,3 +257,12 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 @media(prefers-reduced-motion:reduce){
  body,.hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:none!important}
 }
+
+/* Mobile: move a small viewport-sized texture layer instead of repainting a fixed body background. */
+@media(max-width:750px) and (prefers-reduced-motion:no-preference){
+ body{isolation:isolate;animation:none;background-image:radial-gradient(ellipse at 85% 0%,#242128 0,transparent 45%);background-size:100% 720px;background-repeat:no-repeat;background-attachment:scroll}
+ body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:none;background-image:var(--k1-dot-soft);background-size:12px 12px;animation:k1-mobile-dot-drift 9s ease-in-out infinite alternate}
+ @keyframes k1-mobile-dot-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(5px,4px,0)}}
+ @keyframes k1-mobile-panel-drift{from{background-position:0 0,0 0}to{background-position:5px 4px,0 0}}
+ .hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:k1-mobile-panel-drift 10s ease-in-out infinite alternate}
+}
