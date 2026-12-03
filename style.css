@@ -7,3 +7,6 @@
 
 /* Interactive driver rows */
 .driver-row{cursor:pointer}.driver-row td{transition:background .16s ease}.driver-row:hover td,.driver-row:focus-within td{background:#34343f!important}.driver-table-link{display:inline-flex;align-items:center;gap:7px;color:inherit;font-weight:800;text-decoration:none}.driver-table-link:hover,.driver-table-link:focus-visible{color:#ff7379;text-decoration:underline;text-underline-offset:3px}.driver-link-arrow{color:#ff7379;font-size:12px;opacity:.65}.driver-row:hover .driver-link-arrow,.driver-row:focus-within .driver-link-arrow{opacity:1}.driver-table-link:focus-visible{outline:2px solid #ff7379;outline-offset:3px;border-radius:2px}
+
+/* GP event date */
+.gp-date-block{display:flex;flex-direction:column;gap:5px;margin:-12px 0 24px;padding:20px 24px;border-left:4px solid #e10600;background:#1b1b23;border-radius:0 10px 10px 0}.gp-date-label{font-size:11px;letter-spacing:.14em;font-weight:800;color:#ff7379}.gp-date-long{font-size:clamp(21px,3vw,34px);line-height:1.2;font-weight:900;letter-spacing:-.025em}.gp-date-time{color:#c5c5ce;font-size:15px;font-weight:700}@media(max-width:600px){.gp-date-block{padding:16px;margin-bottom:18px}}
