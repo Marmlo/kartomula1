@@ -246,3 +246,14 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* Barely perceptible dot drift; static artwork and text stay in place. */
+@media(prefers-reduced-motion:no-preference){
+ @keyframes k1-dot-drift{from{background-position:0 0,0 0}to{background-position:3px 2px,0 0}}
+ body{animation:k1-dot-drift 18s ease-in-out infinite alternate}
+ .hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:k1-dot-drift 18s ease-in-out infinite alternate}
+ .home-champ-panel::before,.home-feature::before{animation-duration:22s;animation-delay:-6s}
+}
+@media(prefers-reduced-motion:reduce){
+ body,.hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:none!important}
+}
