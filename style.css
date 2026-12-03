@@ -10,3 +10,27 @@
 
 /* GP event date */
 .gp-date-block{display:flex;flex-direction:column;gap:5px;margin:-12px 0 24px;padding:20px 24px;border-left:4px solid #e10600;background:#1b1b23;border-radius:0 10px 10px 0}.gp-date-label{font-size:11px;letter-spacing:.14em;font-weight:800;color:#ff7379}.gp-date-long{font-size:clamp(21px,3vw,34px);line-height:1.2;font-weight:900;letter-spacing:-.025em}.gp-date-time{color:#c5c5ce;font-size:15px;font-weight:700}@media(max-width:600px){.gp-date-block{padding:16px;margin-bottom:18px}}
+
+/* Championship standings: points first, compact GP results, sticky identity */
+.championship-wrap{max-width:100%;isolation:isolate;overscroll-behavior-x:contain}
+.championship-table{border-spacing:0 4px;table-layout:auto;font-variant-numeric:tabular-nums}
+.championship-table th,.championship-table td{padding:9px 12px}
+.championship-table .champ-rank{width:44px;text-align:center;border-left:3px solid #555;font-weight:900}
+.champ-rank-gold .champ-rank{color:#f6cb63;border-left-color:#f6cb63}
+.champ-rank-silver .champ-rank{color:#d2dbe5;border-left-color:#d2dbe5}
+.champ-rank-bronze .champ-rank{color:#cf936c;border-left-color:#cf936c}
+.championship-table .champ-driver{min-width:132px}
+.champ-driver-link{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.2}
+.champ-driver-number{display:block;color:#a6a6b3;font-size:10px;font-weight:700;line-height:1.2;margin-bottom:3px}
+.champ-driver-name{display:block;font-weight:800;white-space:normal;line-height:1.18}
+.championship-table .champ-total-head,.championship-table .champ-total{color:#f6cb63;text-align:center;background:#302a22!important;border-inline:1px solid #4b3b22}
+.championship-table .champ-total{font-weight:900;font-size:clamp(21px,2.4vw,30px);letter-spacing:-.04em}
+.championship-table .champ-gp-head,.championship-table .champ-gp{text-align:center;min-width:62px;padding:7px 8px}
+.champ-gp-result{display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.15}
+.champ-gp-points{font-size:19px;font-weight:850;color:#f4f4f6}
+.champ-gp-position{font-size:10px;font-weight:700;color:#9c9ca9;min-width:25px;padding:2px 4px;border-radius:3px;background:#ffffff09}
+.champ-medal-gold{color:#eac675;background:#eac67519}
+.champ-medal-silver{color:#c8d1dc;background:#c8d1dc17}
+.champ-medal-bronze{color:#c68d68;background:#c68d6818}
+.champ-no-result{color:#787883;font-size:14px}
+@media(max-width:600px){.championship-table th,.championship-table td{padding:7px 7px}.championship-table .champ-rank{width:30px;min-width:30px}.championship-table .champ-driver{min-width:105px;max-width:135px}.champ-driver-name{font-size:13px}.championship-table .champ-total{min-width:46px;font-size:22px}.championship-table .champ-gp-head,.championship-table .champ-gp{min-width:44px;padding:6px 4px}.champ-gp-points{font-size:16px}.champ-gp-position{font-size:9px}.championship-table th{font-size:9px;letter-spacing:0}.championship-table .champ-rank,.championship-table th:first-child{position:sticky;left:0;z-index:2}.championship-table .champ-driver,.championship-table th:nth-child(2){position:sticky;left:30px;z-index:2}.championship-table .champ-total,.championship-table th:nth-child(3){position:sticky;left:135px;z-index:2}.championship-table .champ-driver,.championship-table th:nth-child(2){width:105px;min-width:105px;max-width:105px}.championship-table .champ-rank,.championship-table th:first-child{width:30px;min-width:30px;max-width:30px}.championship-table .champ-total{border-right:1px solid #5b492c}}
