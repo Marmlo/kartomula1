@@ -96,3 +96,31 @@ header{background-image:linear-gradient(90deg,transparent 10%,#09090d 52%),var(-
 
 /* Previous / next GP */
 .gp-navigation{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.gp-nav-item{display:flex;align-items:center;gap:12px;min-width:0;background:#1b1b23;border:1px solid #3c3c47;border-radius:6px;padding:12px 15px;color:#f4f4f6;transition:background .18s,border-color .18s}.gp-nav-item:hover,.gp-nav-item:focus-visible{background:#29212a;border-color:#ff7379;text-decoration:none}.gp-nav-arrow{color:#ff7379;font-size:23px;font-weight:800;flex-shrink:0}.gp-nav-copy{display:flex;flex-direction:column;min-width:0;gap:4px}.gp-nav-copy small{font-size:11px;color:#b9b9c5;text-transform:uppercase;letter-spacing:.04em}.gp-nav-copy strong{font-size:15px;line-height:1.25;overflow-wrap:anywhere}.gp-nav-next{flex-direction:row-reverse;text-align:right}.gp-nav-next .gp-nav-copy{margin-left:auto}.gp-nav-item:focus-visible{outline:2px solid #ff7379;outline-offset:3px}@media(max-width:600px){.gp-navigation{gap:7px}.gp-nav-item{padding:10px 8px;gap:6px}.gp-nav-copy small{font-size:9px}.gp-nav-copy strong{font-size:12px}.gp-nav-arrow{font-size:18px}}
+
+/* Compact square homepage race cards on mobile; desktop/calendar unchanged */
+@media(max-width:600px){
+ #track.race-track{gap:10px;padding-bottom:4px;scroll-padding-inline:0;align-items:flex-start}
+ #track .race-card{flex:0 0 min(78vw,300px);width:min(78vw,300px);aspect-ratio:1/1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto;position:relative;overflow:hidden;border-radius:8px;isolation:isolate}
+ #track .race-card .gp-image-link{min-height:0;height:100%;display:block}
+ #track .race-card .race-image{width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:cover}
+ #track .race-card .inner{display:flex;flex-direction:column;gap:4px;padding:8px 10px 10px;min-width:0;background:#191920}
+ #track .race-card .section-top{gap:4px;line-height:1.15;min-width:0}
+ #track .race-card .section-top small{font-size:10px;white-space:nowrap;font-weight:800}
+ #track .race-card .section-top .pill{font-size:8px;line-height:1.1;padding:3px 4px;max-width:72%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ #track .race-card h3{font-size:clamp(13px,3.8vw,16px);line-height:1.12;margin:2px 0;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ #track .race-card .home-race-date{font-size:10px;line-height:1.2;color:#b9b9c5;margin:0}
+ #track .race-card .inner>.btn{font-size:10px;padding:5px 8px;line-height:1.2;align-self:stretch;text-align:center;margin-top:3px}
+ #track .race-card .mini-podium{padding:0;margin:3px 0 0;background:none;border:0;border-radius:0}
+ #track .race-card .mini-podium h4{display:none}
+ #track .race-card .podium-three{gap:3px}
+ #track .race-card .mini-podium .podium-place{padding:4px 2px 3px;gap:2px;border-top-width:2px;min-height:0;border-radius:3px 3px 0 0}
+ #track .race-card .mini-podium .podium-p1{height:60px}
+ #track .race-card .mini-podium .podium-p2{height:54px}
+ #track .race-card .mini-podium .podium-p3{height:49px}
+ #track .race-card .mini-podium .podium-position{font-size:12px}
+ #track .race-card .mini-podium .podium-name{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%;line-height:1.2}
+ #track .race-card .mini-podium .podium-points{font-size:10px;line-height:1}
+ #track .race-card .mini-podium .podium-points small{font-size:7px}
+ #track .race-card-upcoming .inner{padding-bottom:12px;gap:6px}
+}
+@media(max-width:360px){#track .race-card{flex-basis:82vw;width:82vw}#track .race-card .inner{padding:6px 8px}#track .race-card .mini-podium .podium-p1{height:54px}#track .race-card .mini-podium .podium-p2{height:48px}#track .race-card .mini-podium .podium-p3{height:44px}}
