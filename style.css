@@ -77,3 +77,19 @@ header{background-image:linear-gradient(90deg,transparent 10%,#09090d 52%),var(-
 
 /* Cross-navigation and timing feedback */
 .gp-inline-link,.gp-cell-link{color:inherit;text-decoration:none}.gp-inline-link:hover,.gp-inline-link:focus-visible{color:#ff7379;text-decoration:underline;text-underline-offset:3px}.gp-cell-link{display:block;padding:5px 3px;border-radius:4px}.gp-cell-link:hover,.gp-cell-link:focus-visible{background:#ffffff13;text-decoration:none}.gp-inline-link:focus-visible,.gp-cell-link:focus-visible,.gp-image-link:focus-visible{outline:2px solid #ff7379;outline-offset:3px}.gp-image-link{display:block;overflow:hidden}.gp-image-link .race-image{transition:filter .18s ease}.gp-image-link:hover .race-image{filter:brightness(1.13)}.podium-delta.delta-faster{color:#80e6a3;background:#163625;padding:3px 7px;border-radius:4px}.podium-delta.delta-slower{color:#ff8c93;background:#411e27;padding:3px 7px;border-radius:4px}.podium-delta.delta-neutral,.podium-delta.delta-reference{color:#f4f4f6}.championship-table .champ-gp{padding:3px 4px}
+
+/* Unified timing and scoring language */
+.fastest-lap{color:#d5a1ff!important;font-weight:800;background-color:#3a2452!important;border-radius:4px;padding:3px 5px}
+.gp-results-table .gp-total-points{font-size:20px;font-weight:800;text-align:center;color:#e7e7ec}
+.gp-results-table .gp-session{padding:7px 10px;text-align:center;min-width:110px}
+.session-result{display:flex;flex-direction:column;align-items:center;gap:4px;line-height:1.2}
+.session-top{display:flex;align-items:center;justify-content:center;gap:7px}
+.session-top strong{font-size:19px;color:#f4f4f6;white-space:nowrap}
+.session-top strong small{font-size:9px}
+.result-position{display:inline-block;font-size:12px;font-weight:800;padding:3px 6px;border-radius:4px;min-width:24px;text-align:center}
+.result-position.champ-medal-neutral,.table-rank.champ-medal-neutral{color:#a6a6b3}
+.result-lap{font-size:13px;font-weight:700;color:#e0e0e8;white-space:nowrap;font-variant-numeric:tabular-nums}
+.session-speed,.session-total-time{font-size:10px;color:#a6a6b3;white-space:nowrap}
+.table-points{color:#f6cb63!important;font-weight:900;font-size:19px;background:#302a22!important;text-align:center}
+.table-rank{font-weight:700;text-align:center}
+@media(max-width:600px){.gp-results-table .gp-session{min-width:96px;padding:6px}.gp-results-table .gp-total-points{font-size:16px}.session-top strong{font-size:16px}.result-lap{font-size:11px}}
