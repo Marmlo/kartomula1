@@ -247,22 +247,18 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 
-/* Barely perceptible dot drift; static artwork and text stay in place. */
-@media(prefers-reduced-motion:no-preference){
- @keyframes k1-dot-drift{from{background-position:0 0,0 0}to{background-position:3px 2px,0 0}}
- body{animation:k1-dot-drift 18s ease-in-out infinite alternate}
- .hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:k1-dot-drift 18s ease-in-out infinite alternate}
- .home-champ-panel::before,.home-feature::before{animation-duration:22s;animation-delay:-6s}
-}
-@media(prefers-reduced-motion:reduce){
- body,.hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:none!important}
-}
 
-/* Mobile: move a small viewport-sized texture layer instead of repainting a fixed body background. */
-@media(max-width:750px) and (prefers-reduced-motion:no-preference){
- body{isolation:isolate;animation:none;background-image:radial-gradient(ellipse at 85% 0%,#242128 0,transparent 45%);background-size:100% 720px;background-repeat:no-repeat;background-attachment:scroll}
- body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:none;background-image:var(--k1-dot-soft);background-size:12px 12px;animation:k1-mobile-dot-drift 9s ease-in-out infinite alternate}
- @keyframes k1-mobile-dot-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(5px,4px,0)}}
- @keyframes k1-mobile-panel-drift{from{background-position:0 0,0 0}to{background-position:5px 4px,0 0}}
- .hero::before,.page-head::before,.overview::before,.home-champ-panel::before,.home-feature::before,.next-countdown::before{animation:k1-mobile-panel-drift 10s ease-in-out infinite alternate}
+/* Moving texture layer: transform rather than animated background-position. */
+@media(prefers-reduced-motion:no-preference){
+ @keyframes k1-texture-float{0%{transform:translate3d(-4px,-3px,0)}100%{transform:translate3d(4px,3px,0)}}
+ body{isolation:isolate;background-image:radial-gradient(ellipse at 85% 0%,#242128 0,transparent 45%);background-size:100% 720px;background-repeat:no-repeat;background-attachment:scroll}
+ body::before{content:"";position:fixed;inset:-12px;pointer-events:none;z-index:-1;background-image:var(--k1-dot-soft);background-size:12px 12px;animation:k1-texture-float 12s linear infinite alternate;will-change:transform}
+ .hero,.page-head,.overview{overflow:hidden}
+ .hero::before,.page-head::before,.overview::before,.home-feature::before,.next-countdown::before{inset:-10px;animation:k1-texture-float 12s linear infinite alternate}
+ .home-champ-panel::before{background-image:linear-gradient(130deg,transparent 30%,var(--champ-tint));background-size:100% 100%}
+ .home-champ-panel::after{content:"";position:absolute;inset:-10px;pointer-events:none;z-index:-1;background-image:var(--k1-dot);background-size:8px 8px;mask-image:linear-gradient(135deg,transparent 10%,#000 85%);opacity:.45;animation:k1-texture-float 12s linear infinite alternate}
+ @media(max-width:750px){
+  body::before{animation-duration:7s;background-image:radial-gradient(circle,rgba(255,255,255,.115) 0 .85px,transparent 1.15px)}
+  .hero::before,.page-head::before,.overview::before,.home-feature::before,.next-countdown::before,.home-champ-panel::after{animation-duration:7s;opacity:.65}
+ }
 }
