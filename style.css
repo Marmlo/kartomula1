@@ -230,3 +230,19 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .standings-chart{background:#191920;border:1px solid #3b3b46;border-top:2px solid #e10600;border-radius:0 9px 9px 9px;padding:18px;margin:15px 0 34px;min-width:0}.standings-chart h3{margin:0 0 5px;font-size:20px;font-style:italic}.standings-chart p{margin:0 0 8px;font-size:12px;color:#b9b9c5}.standings-chart svg{display:block;width:100%;height:auto;max-height:350px}.chart-legend{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin-top:8px}.chart-legend>a,.chart-legend>span{display:flex;align-items:center;gap:6px;color:#f4f4f6;font-size:12px}.chart-key{display:inline-block;width:10px;height:10px;border-radius:2px;flex-shrink:0}.chart-legend>a:hover{color:#ff7379}
 @media(max-width:750px){.next-countdown{grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px;margin-bottom:16px}.countdown-digits{grid-column:1/-1;grid-row:2}.countdown-link{grid-column:2;grid-row:1;padding:8px 10px}.countdown-title h2{font-size:21px}.countdown-digits>div{padding:9px 4px}.countdown-digits strong{font-size:25px}.countdown-digits small{font-size:9px}.standings-chart{padding:12px;margin-bottom:24px}.standings-chart h3{font-size:17px}.chart-legend{gap:7px 12px}.chart-legend>a,.chart-legend>span{font-size:11px}}
 
+
+/* Snappy motion: compositor-friendly transforms, no continuous background effects. */
+@media(prefers-reduced-motion:no-preference){
+ .btn,header nav a,.gp-nav-item,.home-standing-row,.driver-card,.home-grid-driver,.race-card{transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease,transform 160ms cubic-bezier(.2,.8,.2,1)}
+ .driver-card .portrait,.home-grid-driver .portrait,.gp-image-link .race-image{transition:transform 220ms cubic-bezier(.2,.8,.2,1)}
+ .btn:active,.gp-nav-item:active{transform:scale(.98)}
+ @media(hover:hover) and (pointer:fine){
+  .driver-card:hover,.home-grid-driver:hover,.race-card:hover{transform:translateY(-2px)}
+  .driver-card:hover .portrait,.home-grid-driver:hover .portrait,.gp-image-link:hover .race-image{transform:scale(1.025)}
+  .home-standing-row:hover,.gp-nav-item:hover{transform:translateX(2px)}
+ }
+ .driver-card,.home-grid-driver,.gp-image-link{overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
