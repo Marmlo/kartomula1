@@ -294,3 +294,6 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .gp-cta:hover,.gp-cta:focus-visible,.gp-cta:active{color:#fff;background:#e10600;text-decoration:none}
 @media(prefers-reduced-motion:no-preference){.gp-cta{transition:background-color 160ms ease,border-color 160ms ease}.gp-cta svg{transition:transform 160ms ease}.gp-cta:hover svg,.gp-cta:focus-visible svg{transform:translateX(3px)}}
 @media(max-width:600px){#track .race-card .gp-cta{min-height:28px;padding:5px 8px;font-size:10px;margin-top:3px}#track .race-card .gp-cta svg{width:14px;height:14px}}
+
+/* Button-controlled vertical standings viewport. */
+.standing-scroll-window{position:relative;overflow:hidden;overflow-anchor:none;scrollbar-width:none;overscroll-behavior:contain}.standing-scroll-window::-webkit-scrollbar{display:none}.standing-scroll-window .home-standing-item{flex:none;min-width:0}.standing-scroll-window .home-standing-item[inert]{pointer-events:none}
