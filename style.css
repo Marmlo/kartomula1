@@ -487,3 +487,9 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .stats-control .stat-group-picker[open]>summary .button-icon{transform:rotate(-90deg)}
 
 .stat-selected-drivers{align-items:center;margin:12px 0}.stat-visible-label{font-size:10px;font-weight:700;color:#b9b9c5;margin-right:4px;text-transform:uppercase;letter-spacing:.04em}
+
+/* Header navigation: red hover and bold active section. */
+#nav a:not(.cta){color:#f4f4f6;font-weight:600;text-decoration:none}
+#nav a:not(.cta):hover,#nav a:not(.cta):focus-visible{color:#ff4048;text-decoration:none}
+#nav a:not(.cta)[aria-current]{color:#ff4048;font-weight:900}
+#nav a.cta:hover,#nav a.cta:focus-visible,#nav a.cta[aria-current]{background:transparent;color:#ff4048;border-color:#e10600;font-weight:900}
