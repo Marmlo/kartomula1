@@ -354,3 +354,13 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .mini-gp-results tr:last-child td{border-bottom:0}
 @media(prefers-reduced-motion:no-preference){.calendar-results>summary svg{transition:transform 150ms ease}.calendar-results[open] .calendar-results-body{animation:mini-results-in 160ms ease-out}@keyframes mini-results-in{from{opacity:.5;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}}
 @media(max-width:600px){.mini-gp-results th,.mini-gp-results td{padding:6px 3px;font-size:10px}.mini-gp-results th{font-size:8px}.calendar-results>summary{padding:12px 4px 4px}}
+
+/* Individual GP: compact results by default, optional technical session details. */
+.gp-results-section:not(.show-session-details) .session-speed,.gp-results-section:not(.show-session-details) .session-total-time{display:none}
+.gp-results-toolbar{display:flex;justify-content:flex-end;margin:0 0 9px}
+.gp-detail-toggle{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;background:transparent;border:1px solid #494952;border-radius:4px;color:#e7e7ec;font-size:12px;font-weight:600;line-height:1.2}
+.gp-detail-toggle:hover,.gp-detail-toggle:focus-visible{background:#29212a;border-color:#e10600;transform:none;filter:none;color:white}
+.gp-detail-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.gp-results-section:not(.show-session-details) .session-result{gap:3px}
+.gp-results-section:not(.show-session-details) .gp-session{padding-top:5px;padding-bottom:5px}
+@media(prefers-reduced-motion:no-preference){.gp-detail-toggle svg{transition:transform 150ms ease}.gp-detail-toggle{transition:background-color 150ms ease,border-color 150ms ease}}
