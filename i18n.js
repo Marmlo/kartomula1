@@ -33,3 +33,5 @@ Object.assign(translations,{"Temporada concluída":["Temporada concluída","Seas
 Object.assign(translations,{"Líder":["Líder","Leader","Líder","DevwI'"],"À frente":["À frente","Ahead","À frente","tlhop"],"Diferença para o líder":["Diferença para o líder","Gap to leader","Diferença para o líder","DevwI' PTS pIm"],"Diferença para o piloto à frente":["Diferença para o piloto à frente","Gap to driver ahead","Diferença para o piloto à frente","tlhop chIjwI' PTS pIm"]});
 
 Object.assign(translations,{"Anterior":["Anterior","Previous","Anterior","vorgh"],"Seguinte":["Seguinte","Next","Seguinte","veb"]});
+
+Object.assign(translations,{"Mostrar detalhes":["Mostrar detalhes","Show details","Mostrar detalhes","De' yIcha'"],"Ocultar detalhes":["Ocultar detalhes","Hide details","Ocultar detalhes","De' yISo'"]});
