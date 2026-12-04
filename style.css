@@ -274,3 +274,23 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 /* Five grid overview metrics, responsive without changing profile stats. */
 .grid-overview .metrics{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:750px){.grid-overview .metrics{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:14px}.grid-overview .metric{grid-column:span 2;min-width:0}.grid-overview .metric:nth-child(n+4){grid-column:span 3}}
+
+/* Home standings: portraits for every driver and compact independent navigation. */
+.home-standing-item[hidden]{display:none!important}
+.home-standing-row:not(.home-standing-leader) .home-leader-portrait{width:38px;height:40px}
+.home-standing-row .home-leader-portrait .portrait{object-fit:cover}
+.standings-pager{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:8px 0 2px}
+.standings-pager small{color:#b9b9c5;font-size:11px;font-variant-numeric:tabular-nums;min-width:65px;text-align:center}
+.standings-pager button{display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;padding:0;background:transparent;border:1px solid #494952;color:#ddd;border-radius:4px}
+.standings-pager button:hover:not(:disabled),.standings-pager button:focus-visible{border-color:var(--champ-accent);background:#30303a}
+.standings-pager button:disabled{opacity:.3;transform:none;filter:none}
+@media(max-width:750px){.home-standing-row:not(.home-standing-leader) .home-leader-portrait{width:29px;height:32px}.standings-pager button{width:38px;height:34px}}
+/* GP cards: full-width outlined CTA, with a proper SVG arrow. */
+.race-card,.calendar-race-card{display:flex;flex-direction:column}
+.race-card .inner{display:flex;flex-direction:column;flex:1}
+.gp-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:10px 14px;border:1px solid #e10600;border-radius:5px;background:transparent;color:#fff;font-size:14px;font-weight:800;line-height:1.2;text-decoration:none}
+.race-card .gp-cta,.calendar-race-card .gp-cta{margin-top:auto}
+.gp-cta svg{flex-shrink:0}
+.gp-cta:hover,.gp-cta:focus-visible,.gp-cta:active{color:#fff;background:#e10600;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.gp-cta{transition:background-color 160ms ease,border-color 160ms ease}.gp-cta svg{transition:transform 160ms ease}.gp-cta:hover svg,.gp-cta:focus-visible svg{transform:translateX(3px)}}
+@media(max-width:600px){#track .race-card .gp-cta{min-height:28px;padding:5px 8px;font-size:10px;margin-top:3px}#track .race-card .gp-cta svg{width:14px;height:14px}}
