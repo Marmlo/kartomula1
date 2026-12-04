@@ -161,12 +161,12 @@ const statDashSets={overview:['trend','rankTrend','points','wins','podiums','fas
 function statDashboard(rows,done,preset,columns,sort){
  const active=rows.filter(r=>r.val.gp>0);
  const order=(key)=>{const f=statField(key),val=r=>Array.isArray(r.val[key])?r.val[key].at(-1):r.val[key];return active.filter(r=>Number.isFinite(val(r))).slice().sort((a,b)=>(f[2]==='asc'?val(a)-val(b):val(b)-val(a))||a.p[1].localeCompare(b.p[1]))};
- const card=(key,label)=>{const leader=order(key)[0],f=statField(key);return '<article class="stat-kpi"><small>'+esc(tr(label))+'</small><strong>'+esc(leader?statFormat(leader.val[key],f):'—')+'</strong><span data-no-translate>'+esc(leader?leader.p[1]:'—')+'</span></article>'};
+ const card=(key,label)=>{const ranked=order(key),leader=ranked[0],f=statField(key);return '<article class="stat-kpi"><small>'+esc(tr(label))+'</small><strong>'+esc(leader?statFormat(leader.val[key],f):'—')+'</strong><span data-no-translate>'+esc(leader?leader.p[1]+(ranked.filter(r=>r.val[key]===leader.val[key]).length>1?' +'+(ranked.filter(r=>r.val[key]===leader.val[key]).length-1):''):'—')+'</span></article>'};
  const kpis='<div class="stat-kpis">'+card('points','Líder em pontos')+card('wins','Mais vitórias GP')+card('bestLap','Volta mais rápida')+card('speed','Velocidade máxima')+'</div>';
  if(!active.length)return kpis+'<p class="stat-chart-empty">'+esc(tr('Sem resultados registados.'))+'</p>';
- const keys=[...new Set([...(statDashSets[preset]||statDashSets.overview),...columns.filter(k=>!/^gp[1-4]$/.test(k))])].filter(k=>statField(k));
+ const keys=(statDashSets[preset]||statDashSets.overview).filter(k=>statField(k));
  const featured=keys.filter(k=>k==='trend'||k==='rankTrend'),other=keys.filter(k=>!featured.includes(k));
- function panel(k){const f=statField(k),line=f[3]==='trend'||f[3]==='rankTrend',ranked=order(k),shown=line?ranked.slice(0,5):ranked.slice(0,5);const chart=statMainChart(shown,f,done);return '<article class="stat-dash-card'+(line?' stat-dash-wide':'')+'"><div class="stat-dash-head"><div><small>'+esc(tr(line?'Evolução':'Top 5'))+'</small><h3>'+esc(tr(f[1]))+'</h3></div><button type="button" class="stat-drill" data-stat-drill="'+k+'" aria-label="'+esc(tr('Ver classificação completa'))+'" title="'+esc(tr('Ver classificação completa'))+'">'+buttonIcon()+'</button></div>'+chart+'</article>'}
+ function panel(k){const f=statField(k),line=f[3]==='trend'||f[3]==='rankTrend',ranked=order(k),shown=ranked.slice(0,5);const chart=statMainChart(shown,f,done);return '<article class="stat-dash-card'+(line?' stat-dash-wide':'')+'"><div class="stat-dash-head"><div><small>'+esc(tr(line?'Evolução':'Top 5'))+'</small><h3>'+esc(tr(f[1]))+'</h3></div><button type="button" class="stat-drill" data-stat-drill="'+k+'" aria-label="'+esc(tr('Ver classificação completa'))+'" title="'+esc(tr('Ver classificação completa'))+'">'+buttonIcon()+'</button></div>'+chart+'</article>'}
  return kpis+'<div class="stat-dash-grid">'+[...featured,...other].map(panel).join('')+'</div>';
 }
 
