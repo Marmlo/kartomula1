@@ -427,3 +427,30 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .stat-table-disclosure{border:1px solid #3c3c46;border-radius:5px;background:#202029;min-width:0}.stat-table-disclosure summary{display:flex;justify-content:space-between;align-items:center;gap:8px;list-style:none;padding:12px;color:#f4f4f6;font-size:13px}.stat-table-disclosure summary::-webkit-details-marker{display:none}.stat-table-disclosure[open] summary .button-icon{transform:rotate(90deg)}.stat-table-disclosure .stat-table-wrap{margin:0 8px 8px}
 @media(prefers-reduced-motion:no-preference){.stat-bar-track i{animation:stat-bar-in 220ms ease-out;transform-origin:left center}@keyframes stat-bar-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
 @media(max-width:600px){.stat-main-chart{padding:10px}.stat-chart-head{margin-bottom:10px}.stat-bar-row{grid-template-columns:minmax(65px,92px) minmax(0,1fr) minmax(36px,auto);gap:7px}.stat-bar-name,.stat-bar-row strong{font-size:10px}.stat-bar-track{height:13px}.stat-chart-legend button{font-size:10px}}
+
+/* Motorsport statistics dashboard: editorial cards, KPI strip and chart panels. */
+.stat-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.stat-kpi{position:relative;min-width:0;display:flex;flex-direction:column;gap:4px;padding:15px 13px;background:linear-gradient(125deg,#2c252c,#202029 70%);border:1px solid #41414a;border-left:3px solid #e10600;border-radius:0 6px 6px 0}
+.stat-kpi small,.stat-dash-head small{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#b9b9c5;font-weight:800}
+.stat-kpi strong{font-size:clamp(22px,3vw,34px);line-height:1.15;font-style:italic;letter-spacing:-.04em;color:#f6cb63;font-variant-numeric:tabular-nums}
+.stat-kpi span{font-size:12px;overflow-wrap:anywhere;color:#f4f4f6;font-weight:700}
+.stat-dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 20px}
+.stat-dash-card{min-width:0;padding:16px;background:linear-gradient(145deg,#22222c,#1c1c24);border:1px solid #41414b;border-top:2px solid #e10600;border-radius:0 7px 5px 5px;overflow:hidden}
+.stat-dash-card:nth-child(even){border-top-color:#78a9de}
+.stat-dash-wide{grid-column:1/-1}
+.stat-dash-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:14px}
+.stat-dash-head h3{margin:4px 0 0;font-size:clamp(17px,2.1vw,23px);font-style:italic}
+.stat-dash-head small{color:#ff979a}
+.stat-drill{display:inline-flex;align-items:center;justify-content:center;flex:none;width:30px;height:30px;padding:0;background:transparent;border:1px solid #51515c;color:#f4f4f6}
+.stat-drill:hover,.stat-drill:focus-visible{background:#e10600;border-color:#e10600;transform:none;filter:none}
+.stat-dash-card .stat-line-chart{max-height:335px}
+.stat-dash-card .stat-bar-row{grid-template-columns:minmax(65px,120px) minmax(0,1fr) minmax(38px,auto);gap:8px}
+.stat-dash-card .stat-bar-track{height:13px}
+.stat-dash-card .stat-bars{gap:4px}
+.stat-analysis{border:1px solid #41414b;background:#202029;padding:0 12px 12px;border-radius:5px;margin-top:16px;scroll-margin-top:16px}
+.stat-analysis>summary{display:flex;justify-content:space-between;align-items:center;padding:12px 0;list-style:none;color:#f4f4f6;font-size:14px}
+.stat-analysis>summary::-webkit-details-marker{display:none}
+.stat-analysis[open]>summary .button-icon{transform:rotate(90deg)}
+.stat-analysis:not([open]){padding-bottom:0}
+@media(min-width:1000px){.stat-dash-wide{grid-column:auto}.stat-dash-card .stat-line-chart{max-height:none}}
+@media(max-width:600px){.stat-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.stat-kpi{padding:10px}.stat-kpi strong{font-size:24px}.stat-dash-grid{grid-template-columns:1fr;gap:10px}.stat-dash-card{padding:12px}.stat-dash-card .stat-bar-row{grid-template-columns:minmax(65px,100px) minmax(0,1fr) minmax(36px,auto)}.stat-analysis{padding-left:8px;padding-right:8px}}
