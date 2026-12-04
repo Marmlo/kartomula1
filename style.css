@@ -326,3 +326,31 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
  .btn:active,.cta:active,#prev:active,#next:active,#menu:active{transform:scale(.98)}
 }
 @media(max-width:600px){.btn,.cta{gap:8px}.btn .button-icon,.cta .button-icon{width:15px;height:15px}.gp-nav-arrow .button-icon{width:18px;height:18px}}
+
+/* Calendar results: compact, collapsed by default, independent card heights. */
+.calendar-race-grid{align-items:start}
+.calendar-race-card{min-width:0}
+.calendar-race-card .gp-cta{margin-top:12px}
+.calendar-results{min-width:0;margin-top:8px;border-top:1px solid #3c3c46}
+.calendar-results>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;padding:10px 4px 2px;color:#e7e7ec;font-size:12px;font-weight:600;cursor:pointer}
+.calendar-results>summary::-webkit-details-marker{display:none}
+.calendar-results>summary:hover,.calendar-results>summary:focus-visible{color:#fff}
+.calendar-results>summary:focus-visible{outline:2px solid #ff7379;outline-offset:3px}
+.calendar-results[open]>summary svg{transform:rotate(180deg)}
+.calendar-results-body{margin-top:10px;min-width:0}
+.calendar-results-body>p{font-size:12px;margin:6px 0}
+.mini-results-wrap{overflow-x:auto;border:1px solid #383842;border-radius:4px}
+.mini-gp-results{width:100%;border-spacing:0;border-collapse:collapse;min-width:0;font-size:11px;line-height:1.3}
+.mini-gp-results th,.mini-gp-results td{padding:7px 5px;text-align:center;border:0;border-bottom:1px solid #33333e;white-space:nowrap;font-size:11px}
+.mini-gp-results th{font-size:9px;color:#b9b9c5;background:#25252e}
+.mini-gp-results th:nth-child(2),.mini-gp-results .mini-driver{text-align:left;white-space:normal;overflow-wrap:anywhere}
+.mini-gp-results .mini-driver{font-weight:700;min-width:70px}
+.mini-gp-results .mini-driver a{color:inherit}
+.mini-gp-results .mini-points{color:#f6cb63;font-weight:800;background:#332d22}
+.mini-gp-results .mini-rank{font-weight:700}
+.mini-gp-results .mini-rank.champ-medal-gold{background:#383022;color:#f6cb63}
+.mini-gp-results .mini-rank.champ-medal-silver{background:#30353e;color:#e0e7f0}
+.mini-gp-results .mini-rank.champ-medal-bronze{background:#382b26;color:#e2a77e}
+.mini-gp-results tr:last-child td{border-bottom:0}
+@media(prefers-reduced-motion:no-preference){.calendar-results>summary svg{transition:transform 150ms ease}.calendar-results[open] .calendar-results-body{animation:mini-results-in 160ms ease-out}@keyframes mini-results-in{from{opacity:.5;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:600px){.mini-gp-results th,.mini-gp-results td{padding:6px 3px;font-size:10px}.mini-gp-results th{font-size:8px}.calendar-results>summary{padding:12px 4px 4px}}
