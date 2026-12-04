@@ -297,3 +297,32 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 
 /* Button-controlled vertical standings viewport. */
 .standing-scroll-window{position:relative;overflow:hidden;overflow-anchor:none;scrollbar-width:none;overscroll-behavior:contain}.standing-scroll-window::-webkit-scrollbar{display:none}.standing-scroll-window .home-standing-item{flex:none;min-width:0}.standing-scroll-window .home-standing-item[inert]{pointer-events:none}
+
+/* Unified action language: filled primary, outlined secondary, neutral utility. */
+.btn,.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid #e10600;border-radius:5px;line-height:1.25;color:#fff;background:#e10600;text-decoration:none}
+.btn:hover,.cta:hover,.btn:focus-visible,.cta:focus-visible{background:#bd080b;border-color:#ff555b;filter:none;transform:none;text-decoration:none}
+.btn.outline{background:transparent;border-color:#e10600;color:#f4f4f6}
+.btn.outline:hover,.btn.outline:focus-visible,.btn.outline:active{background:#e10600;border-color:#e10600;color:#fff}
+.btn-back{border-color:#50505c!important;font-size:13px;padding:8px 12px}
+.btn-back:hover,.btn-back:focus-visible{border-color:#e10600!important;background:#332126!important}
+.button-icon{display:inline-block;flex:none;vertical-align:middle}
+.home-feature-cta,.home-standings-bottom .btn{display:flex;justify-content:space-between;width:100%}
+.home-result-actions .btn,.countdown-link,.home-standings-link{gap:9px}
+.home-result-actions .button-icon,.countdown-link .button-icon,.home-standings-link .button-icon{width:16px;height:16px}
+#prev,#next,#menu,.error button{background:#191920;border:1px solid #494952;color:#f4f4f6;border-radius:5px}
+#prev,#next{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0}
+#prev:hover,#next:hover,#menu:hover,.error button:hover{background:#302127;border-color:#e10600;filter:none;transform:none}
+#language:hover,#language:focus-visible{border-color:#e10600}
+.gp-nav-item:hover,.gp-nav-item:focus-visible{border-color:#e10600;background:#29212a;transform:none}
+.gp-nav-arrow{display:flex;align-items:center}
+.gp-nav-arrow .button-icon{width:22px;height:22px}
+.standings-pager button:hover:not(:disabled){filter:none;transform:none}
+.btn:focus-visible,.cta:focus-visible,.gp-cta:focus-visible,button:focus-visible,#language:focus-visible{outline:2px solid #ff7379;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+ .btn,.cta,#prev,#next,#menu,.error button,#language,.standings-pager button{transition:background-color 160ms ease,border-color 160ms ease,color 160ms ease,transform 140ms ease}
+ .button-icon{transition:transform 160ms ease}
+ .btn:hover .button-icon,.cta:hover .button-icon,.gp-nav-next:hover .button-icon{transform:translateX(3px)}
+ .btn-back:hover .button-icon,.gp-nav-prev:hover .button-icon{transform:translateX(-3px)}
+ .btn:active,.cta:active,#prev:active,#next:active,#menu:active{transform:scale(.98)}
+}
+@media(max-width:600px){.btn,.cta{gap:8px}.btn .button-icon,.cta .button-icon{width:15px;height:15px}.gp-nav-arrow .button-icon{width:18px;height:18px}}
