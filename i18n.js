@@ -43,3 +43,5 @@ Object.assign(translations,{"Ver tabela de dados":["Ver tabela de dados","View d
 Object.assign(translations,{"Líder em pontos":["Líder em pontos","Points leader","Líder em pontos"],"Mais vitórias GP":["Mais vitórias GP","Most GP wins","Mais vitórias GP"],"Volta mais rápida":["Volta mais rápida","Fastest lap","Volta mais rápida"],"Velocidade máxima":["Velocidade máxima","Top speed","Velocidade máxima"],"Explorar todos os dados":["Explorar todos os dados","Explore all data","Explorar todos os dados"],"Ver classificação completa":["Ver classificação completa","View full leaderboard","Ver classificação completa"],"Evolução":["Evolução","Progression","Evolução"]});
 
 Object.assign(translations,{"Limpar seleção":["Limpar seleção","Clear selection","Limpar seleção"]});
+
+Object.assign(translations,{"Pilotos apresentados":["Pilotos apresentados","Displayed drivers","Pilotos exibidos"]});
