@@ -479,3 +479,9 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .stat-driver-chip:hover{background:#43282e;border-color:#e10600;transform:none;filter:none}
 .stat-driver-chip span:last-child{font-size:15px;color:#ff979a;line-height:1}
 @media(max-width:600px){.stat-group-options{left:auto;right:0;width:230px}}
+
+/* Match the multi-select to native dashboard filter dimensions. */
+.stats-control .stat-group-picker{margin:0;padding:0;border:0}
+.stats-control .stat-group-picker>summary{height:39px;min-height:39px;box-sizing:border-box;font:400 12px Arial,Helvetica,sans-serif;line-height:1.2}
+.stats-control .stat-group-picker>summary .button-icon{width:14px;height:14px;transform:rotate(90deg)}
+.stats-control .stat-group-picker[open]>summary .button-icon{transform:rotate(-90deg)}
