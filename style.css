@@ -493,3 +493,24 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 #nav a:not(.cta):hover,#nav a:not(.cta):focus-visible{color:#ff4048;text-decoration:none}
 #nav a:not(.cta)[aria-current]{color:#ff4048;font-weight:900}
 #nav a.cta:hover,#nav a.cta:focus-visible,#nav a.cta[aria-current]{background:transparent;color:#ff4048;border-color:#e10600;font-weight:900}
+
+/* Individual driver performance, sharing the stats dashboard design language. */
+.profile-dashboard{margin:28px 0;min-width:0}
+.profile-dash-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.profile-dash-heading h2{margin:4px 0;font-style:italic}.profile-dash-heading .eyebrow{margin:0;color:#ff7379}
+.profile-compare-btn{font-size:12px;padding:8px 12px;flex-shrink:0}
+.profile-compare-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto;gap:10px;align-items:end;background:#202029;border:1px solid #41414a;border-left:3px solid #e10600;padding:12px;border-radius:0 6px 6px 0;margin:12px 0}
+.profile-compare-panel[hidden]{display:none}
+.profile-compare-field{display:flex;flex-direction:column;gap:4px;min-width:0}.profile-compare-field>span{font-size:10px;color:#b9b9c5;text-transform:uppercase;font-weight:800;letter-spacing:.06em}
+.profile-compare-field select{width:100%;height:39px;min-width:0;background:#292932;color:#f4f4f6;border:1px solid #484853;border-radius:4px;font:inherit;font-size:12px;padding:8px}
+.profile-compare-clear{height:39px;font-size:11px;background:transparent;border:1px solid #484853;color:#e7e7ec;padding:7px 10px}.profile-compare-clear:hover{background:#352329;border-color:#e10600;transform:none;filter:none}
+.profile-compare-legend{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.profile-legend-chip{display:inline-flex;align-items:center;gap:7px;background:#282832;border:1px solid #41414a;border-radius:4px;color:#f4f4f6;font-size:12px;font-weight:600;padding:5px 8px}
+.profile-legend-chip i{width:9px;height:9px;border-radius:2px;flex:none}.profile-legend-chip button{background:transparent;border:0;padding:0 2px;color:#ff979a;font-size:17px;line-height:1}.profile-legend-chip button:hover{color:white;transform:none}
+.profile-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.profile-chart-card{min-width:0;padding:16px;background:linear-gradient(145deg,#22222c,#1c1c24);border:1px solid #41414b;border-top:2px solid #e10600;border-radius:0 7px 5px 5px}
+.profile-chart-card h3{margin:0 0 12px;font-size:clamp(17px,2.1vw,22px);font-style:italic}.profile-line-chart{display:block;width:100%;height:auto}
+.profile-bar-groups{display:grid;gap:13px}.profile-bar-group h4{font-size:11px;color:#b9b9c5;margin:0 0 5px}.profile-bar-row{display:grid;grid-template-columns:minmax(30px,44px) minmax(0,1fr) minmax(42px,auto);align-items:center;gap:8px;font-size:11px;margin:4px 0}.profile-bar-row strong{text-align:right;font-variant-numeric:tabular-nums}.profile-bar-row .stat-bar-track{height:10px}
+.profile-stat-table{padding:0 12px;margin-top:12px;border:1px solid #41414b;border-radius:5px;background:#202029}.profile-stat-table>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;padding:12px 0;font-size:13px;color:#f4f4f6}.profile-stat-table>summary::-webkit-details-marker{display:none}.profile-stat-table[open]>summary .button-icon{transform:rotate(90deg)}
+.profile-comparison-table{min-width:100%;border-collapse:collapse;font-size:12px}.profile-comparison-table th,.profile-comparison-table td{padding:9px 10px;text-align:right;white-space:nowrap}.profile-comparison-table th:first-child{text-align:left}.profile-comparison-table tbody th{color:#b9b9c5;font-weight:600}.profile-stat-table .table-wrap{padding-bottom:10px}.profile-stat-note{font-size:11px;margin:12px 0 0}
+@media(max-width:600px){.profile-chart-grid{grid-template-columns:1fr;gap:10px}.profile-chart-card{padding:12px}.profile-dash-heading{flex-wrap:wrap}.profile-compare-panel{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.profile-compare-clear{grid-column:1/-1;height:auto}.profile-comparison-table th,.profile-comparison-table td{font-size:11px;padding:8px}}
