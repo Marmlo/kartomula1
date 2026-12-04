@@ -485,3 +485,5 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .stats-control .stat-group-picker>summary{height:39px;min-height:39px;box-sizing:border-box;font:400 12px Arial,Helvetica,sans-serif;line-height:1.2}
 .stats-control .stat-group-picker>summary .button-icon{width:14px;height:14px;transform:rotate(90deg)}
 .stats-control .stat-group-picker[open]>summary .button-icon{transform:rotate(-90deg)}
+
+.stat-selected-drivers{align-items:center;margin:12px 0}.stat-visible-label{font-size:10px;font-weight:700;color:#b9b9c5;margin-right:4px;text-transform:uppercase;letter-spacing:.04em}
