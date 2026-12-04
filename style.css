@@ -270,3 +270,7 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .table-wrap .driver-row:hover .table-rank.champ-medal-gold,.table-wrap .driver-row:focus-within .table-rank.champ-medal-gold{background:#483b25!important}
 .table-wrap .driver-row:hover .table-rank.champ-medal-silver,.table-wrap .driver-row:focus-within .table-rank.champ-medal-silver{background:#404752!important}
 .table-wrap .driver-row:hover .table-rank.champ-medal-bronze,.table-wrap .driver-row:focus-within .table-rank.champ-medal-bronze{background:#49362d!important}
+
+/* Five grid overview metrics, responsive without changing profile stats. */
+.grid-overview .metrics{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:750px){.grid-overview .metrics{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:14px}.grid-overview .metric{grid-column:span 2;min-width:0}.grid-overview .metric:nth-child(n+4){grid-column:span 3}}
