@@ -454,3 +454,6 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
 .stat-analysis:not([open]){padding-bottom:0}
 @media(min-width:1000px){.stat-dash-wide{grid-column:auto}.stat-dash-card .stat-line-chart{max-height:none}}
 @media(max-width:600px){.stat-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.stat-kpi{padding:10px}.stat-kpi strong{font-size:24px}.stat-dash-grid{grid-template-columns:1fr;gap:10px}.stat-dash-card{padding:12px}.stat-dash-card .stat-bar-row{grid-template-columns:minmax(65px,100px) minmax(0,1fr) minmax(36px,auto)}.stat-analysis{padding-left:8px;padding-right:8px}}
+
+/* Dashboard filters are global; sorting belongs to detailed analysis only. */
+.stats-controls{grid-template-columns:repeat(4,minmax(0,1fr))}.stat-analysis-sort{max-width:320px;margin:12px 0}@media(max-width:900px){.stats-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.stats-controls .stats-control:last-child{grid-column:auto}.stat-analysis-sort{max-width:none}}
