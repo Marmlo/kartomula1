@@ -262,3 +262,11 @@ a.home-standing-row:hover,a.home-standing-row:focus-visible{background:#34343e;b
   .hero::before,.page-head::before,.overview::before,.home-feature::before,.next-countdown::before,.home-champ-panel::after{animation-duration:7s;opacity:.65}
  }
 }
+
+/* Profile GP results: opaque medal cells, consistent on alternate rows and hover. */
+.table-wrap .table-rank.champ-medal-gold{background:#383022;color:#f6cb63}
+.table-wrap .table-rank.champ-medal-silver{background:#30353e;color:#e0e7f0}
+.table-wrap .table-rank.champ-medal-bronze{background:#382b26;color:#e2a77e}
+.table-wrap .driver-row:hover .table-rank.champ-medal-gold,.table-wrap .driver-row:focus-within .table-rank.champ-medal-gold{background:#483b25!important}
+.table-wrap .driver-row:hover .table-rank.champ-medal-silver,.table-wrap .driver-row:focus-within .table-rank.champ-medal-silver{background:#404752!important}
+.table-wrap .driver-row:hover .table-rank.champ-medal-bronze,.table-wrap .driver-row:focus-within .table-rank.champ-medal-bronze{background:#49362d!important}
