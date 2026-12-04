@@ -31,3 +31,5 @@ Object.assign(translations,{"Próximo Grande Prémio":["Próximo Grande Prémio"
 Object.assign(translations,{"Temporada concluída":["Temporada concluída","Season complete","Temporada encerrada","qaStaHvIS DIS rIn"],"Talvez haja mais para o ano…":["Talvez haja mais para o ano…","Maybe more next year…","Quem sabe ano que vem tem mais…","chaq DIS veb Qujqa\u0027lu\u0027…"],"Próxima data por confirmar":["Próxima data por confirmar","Next date to be confirmed","Próxima data a confirmar","jaj veb ngu\u0027lu\u0027pu\u0027be\u0027"]});
 
 Object.assign(translations,{"Líder":["Líder","Leader","Líder","DevwI'"],"À frente":["À frente","Ahead","À frente","tlhop"],"Diferença para o líder":["Diferença para o líder","Gap to leader","Diferença para o líder","DevwI' PTS pIm"],"Diferença para o piloto à frente":["Diferença para o piloto à frente","Gap to driver ahead","Diferença para o piloto à frente","tlhop chIjwI' PTS pIm"]});
+
+Object.assign(translations,{"Anterior":["Anterior","Previous","Anterior","vorgh"],"Seguinte":["Seguinte","Next","Seguinte","veb"]});
